@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+    
+}
+.glav2{
+    text-align: center;
+    margin: 40px;
+}
+.form{
+    
+  margin: auto;
+}
+.in{
+    padding: 20px;
+    font-size:20px;
+    width: 820px;
+    border-radius: 5px;
+
+}
+.but{
+    background-color: chocolate;
+    border: 1px solid black;
+    padding: 5px;
+  
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.sea{
+    display: flex;
+    width: 850px;
+    background-color: chocolate;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    
+}
+.hop{
+    color: white;
+    background-color: blue;
+    padding: 5px;
+    align-items: center;
+    border-radius: 5px;
+}
+.got{
+    display: flex;
+    gap: 20px;
+}
+.lol{
+   width:870px;
+    margin: auto;
+   background-color: grey;
+    justify-content: center;
+    padding: 35px;
+}
